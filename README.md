@@ -23,14 +23,14 @@ FQDN がディレクトリ名と対応しています。
 まずは
 
 ``` sh
-$ npm install
+$ pnpm install
 ```
 
 ### コマンド
 - `./scripts/deploy-demo.sh `: デモページの各種ファイルを配置する。
-- `npm run generate-download-page`: ダウンロードページを生成する。
-- `npm run fill-version`: トップページを生成する。(トップページに最新バージョンを書き込む) 
-- `npm start`: 上記3つを実行します。
+- `pnpm run generate-download-page`: ダウンロードページを生成する。
+- `pnpm run fill-version`: トップページを生成する。(トップページに最新バージョンを書き込む) 
+- `pnpm start`: 上記3つを実行します。
 
 ### ライセンス
 - MIT
