@@ -20,11 +20,11 @@
   "homepage": "https://github.com/WWAWing/sites#readme",
   "devDependencies": {
     "@types/escape-html": "^1.0.4",
-    "@types/node": "^26.0.0",
+    "@types/node": "^24",
     "@types/pug": "^2.0.10",
     "@types/shelljs": "^0.8.15",
     "escape-html": "^1.0.3",
-    "jszip": "^3.10.1",
+    "jszip": "^3.10.2",
     "npm-run-all2": "^8.0.4",
     "pug": "^3.0.4",
     "shelljs": "^0.10.0",
@@ -34,7 +34,7 @@
     "@octokit/rest": "^22.0.1"
   },
   "engines": {
-    "node": ">=26",
+    "node": "24",
     "npm": "使えない",
     "pnpm": ">=12"
   },

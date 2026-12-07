@@ -10,7 +10,9 @@ FQDN がディレクトリ名と対応しています。
 
 
 ## 必要な環境
-- mise もしくは node v26 + pnpm
+- mise もしくは node v24 + pnpm
+  - gatsby が node v26 をサポートしていない(2026-12-07現在)ため、node v24の利用となっています。
+  - フレームワークの乗り換えも検討中
 - **※ \*nix環境以外でのページ生成はサポートされていません。 お手数ですが、Windows の方は Windows Subsystem for Linux のご利用をお願いいたします。**
 
 ## CI類
@@ -23,14 +25,14 @@ FQDN がディレクトリ名と対応しています。
 まずは
 
 ``` sh
-$ npm install
+$ pnpm install
 ```
 
 ### コマンド
 - `./scripts/deploy-demo.sh `: デモページの各種ファイルを配置する。
-- `npm run generate-download-page`: ダウンロードページを生成する。
-- `npm run fill-version`: トップページを生成する。(トップページに最新バージョンを書き込む) 
-- `npm start`: 上記3つを実行します。
+- `pnpm run generate-download-page`: ダウンロードページを生成する。
+- `pnpm run fill-version`: トップページを生成する。(トップページに最新バージョンを書き込む) 
+- `pnpm start`: 上記3つを実行します。
 
 ### ライセンス
 - MIT
